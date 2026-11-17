@@ -1,6 +1,8 @@
 # Release Notes&mdash;ACEtk
 Given here are some release notes for ACEtk.
 
+## ACEtk v1.2.0
+
 ## ACEtk v1.1.0
 This adds support for the electron table ACE file type (e.g., `el` and `el03` libraries).
   - Added `ElectronTable` class and component block classes. This class supports two different but
