@@ -8,7 +8,7 @@ include( shacl_FetchContent )
 
 shacl_FetchContent_Declare( tools
     GIT_REPOSITORY  ../../njoy/tools
-    GIT_TAG         d0902dcabd675d60be2c86a48f32a12488e33dba  # tag: v0.4.5
+    GIT_TAG         d392a8964b8b6490e56bc966bc68068514e670c1  # develop
     )
 
 #######################################################################
